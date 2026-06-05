@@ -27,7 +27,7 @@ export function GallerySection() {
     <section id="gallery" className="py-24 scroll-mt-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(255,100,100,0.8)]">
+          <span className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(247,231,206,0.6)]">
             Portfolio
           </span>
           <h2 className="text-4xl md:text-5xl font-heading font-bold text-foreground mb-6">
@@ -69,7 +69,7 @@ export function GallerySection() {
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.4 }}
                 key={image.id}
-                className="relative group overflow-hidden rounded-2xl cursor-pointer break-inside-avoid transition-all duration-300 shadow-[0_0_40px_rgba(255,100,100,0.4)] hover:shadow-[0_0_60px_rgba(255,100,100,0.6)]"
+                className="relative group overflow-hidden rounded-2xl cursor-pointer break-inside-avoid transition-all duration-300 shadow-[0_0_40px_rgba(212,175,55,0.2)] hover:shadow-[0_0_60px_rgba(212,175,55,0.4)]"
                 onClick={() => setSelectedImage(image.src)}
               >
                 <img

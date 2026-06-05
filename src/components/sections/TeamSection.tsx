@@ -5,34 +5,66 @@ import { motion } from "framer-motion";
 const team = [
   {
     id: 1,
-    name: "Elena Rossi",
-    specialty: "Master Colorist",
-    experience: "12 Years Experience",
+    name: "Debbe Hadfield",
+    specialty: "Owner & Industry Leader",
+    experience: "Since 1991",
     image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=800&auto=format&fit=crop",
     social: { instagram: "#", linkedin: "#" }
   },
   {
     id: 2,
-    name: "Marcus Chen",
-    specialty: "Creative Director",
-    experience: "15 Years Experience",
+    name: "Cindy Palmer",
+    specialty: "Professional Stylist",
+    experience: "Master Stylist",
     image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=800&auto=format&fit=crop",
     social: { instagram: "#", linkedin: "#" }
   },
   {
     id: 3,
-    name: "Sophia Martinez",
-    specialty: "Bridal Specialist",
-    experience: "8 Years Experience",
+    name: "Mackenzie Smith",
+    specialty: "Professional Stylist",
+    experience: "Master Colorist",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop",
     social: { instagram: "#", linkedin: "#" }
   },
   {
     id: 4,
-    name: "David Kim",
-    specialty: "Precision Cutter",
-    experience: "10 Years Experience",
+    name: "Madison Childers",
+    specialty: "Professional Stylist",
+    experience: "Balayage Specialist",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop",
+    social: { instagram: "#", linkedin: "#" }
+  },
+  {
+    id: 5,
+    name: "Mary Pat",
+    specialty: "Professional Stylist",
+    experience: "Senior Stylist",
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=800&auto=format&fit=crop",
+    social: { instagram: "#", linkedin: "#" }
+  },
+  {
+    id: 6,
+    name: "Rene Tompkins",
+    specialty: "Professional Stylist",
+    experience: "Senior Stylist",
+    image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop",
+    social: { instagram: "#", linkedin: "#" }
+  },
+  {
+    id: 7,
+    name: "Shanyia Parker",
+    specialty: "Professional Stylist",
+    experience: "Stylist",
+    image: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=800&auto=format&fit=crop",
+    social: { instagram: "#", linkedin: "#" }
+  },
+  {
+    id: 8,
+    name: "Tony Hadfield",
+    specialty: "Professional Stylist",
+    experience: "Stylist",
+    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop",
     social: { instagram: "#", linkedin: "#" }
   }
 ];
@@ -83,10 +115,25 @@ export function TeamSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-lg text-muted-foreground"
+            className="text-lg text-muted-foreground mb-8"
           >
-            Our carefully selected team of professionals brings passion, precision, and years of international experience to every client.
+            Our carefully selected team of professionals brings passion, precision, and years of experience to every client.
           </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.3 }}
+            className="bg-card border border-border p-8 rounded-3xl shadow-xl text-left mb-16 relative overflow-hidden group"
+          >
+            <div className="absolute top-0 left-0 w-1 h-full bg-primary" />
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent pointer-events-none" />
+            <h3 className="text-2xl font-heading font-bold text-foreground mb-3">About Debbe Hadfield, Owner</h3>
+            <p className="text-muted-foreground leading-relaxed relative z-10">
+              Debbe Hadfield is a Texas native and industry leader since 1991. Her passion is helping clients look and feel beautiful while leading a team of dedicated professionals in a family-focused environment.
+            </p>
+          </motion.div>
         </div>
 
         <motion.div

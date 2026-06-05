@@ -4,6 +4,7 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { TrustSection } from "@/components/sections/TrustSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
+import { PricingSection } from "@/components/sections/PricingSection";
 import { MembershipSection } from "@/components/sections/MembershipSection";
 import { BookingSection } from "@/components/sections/BookingSection";
 import { GallerySection } from "@/components/sections/GallerySection";
@@ -19,6 +20,7 @@ export default function Home() {
         <TrustSection />
         <AboutSection />
         <ServicesSection />
+        <PricingSection />
         <MembershipSection />
         <BookingSection />
         <GallerySection />

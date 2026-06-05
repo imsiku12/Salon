@@ -17,7 +17,7 @@ export function BookingSection() {
   return (
     <section id="booking" className="py-24 scroll-mt-24 bg-muted/30">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="max-w-5xl mx-auto p-[2px] rounded-[3rem] bg-gradient-to-r from-red-500 via-pink-500 to-orange-500 shadow-[0_0_40px_rgba(255,100,100,0.2)] hover:shadow-[0_0_60px_rgba(255,100,100,0.4)] transition-shadow duration-500">
+        <div className="max-w-5xl mx-auto p-[2px] rounded-[3rem] bg-gradient-to-r from-primary/60 via-secondary/60 to-primary/60 shadow-[0_0_40px_rgba(212,175,55,0.2)] hover:shadow-[0_0_60px_rgba(212,175,55,0.4)] transition-shadow duration-500">
           <div className="w-full h-full bg-black rounded-[calc(3rem-2px)] p-8 md:p-16 flex flex-col lg:flex-row gap-16 relative overflow-hidden">
           
           {/* Decorative Elements */}
@@ -25,7 +25,7 @@ export function BookingSection() {
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
 
           <div className="lg:w-5/12 relative z-10 flex flex-col justify-center">
-            <span className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(255,100,100,0.8)]">
+            <span className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(247,231,206,0.6)]">
               Reservation
             </span>
             <h2 className="text-4xl md:text-5xl font-heading font-bold text-foreground mb-6 leading-tight">
@@ -78,10 +78,12 @@ export function BookingSection() {
                     <label className="text-sm font-medium text-foreground">Service</label>
                     <select required className="w-full bg-muted/50 border border-border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-secondary/50 transition-all text-foreground">
                       <option value="">Select a service...</option>
-                      <option value="haircut">Haircut & Styling</option>
-                      <option value="color">Hair Color</option>
-                      <option value="treatment">Treatment</option>
-                      <option value="bridal">Bridal / Special Event</option>
+                      <option value="coloring">Hair Coloring</option>
+                      <option value="womens-styling">Women's Haircuts & Styling</option>
+                      <option value="mens-grooming">Men's Grooming</option>
+                      <option value="childrens">Children's Haircuts</option>
+                      <option value="treatments">Hair Treatments</option>
+                      <option value="waxing">Facial Waxing</option>
                     </select>
                   </div>
 

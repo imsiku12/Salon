@@ -74,7 +74,7 @@ export function Navbar() {
               </Link>
             </MagneticEffect>
             <MagneticEffect>
-              <Button className={`rounded-full font-button transition-all duration-300 hover:shadow-[0_0_30px_rgba(255,100,100,0.6)] ${
+              <Button className={`rounded-full font-button transition-all duration-300 hover:shadow-[0_0_30px_rgba(212,175,55,0.6)] ${
                 isScrolled 
                   ? "bg-primary text-primary-foreground hover:bg-primary/90" 
                   : "bg-white text-black hover:bg-white/90"

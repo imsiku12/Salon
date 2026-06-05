@@ -7,28 +7,40 @@ import { TiltCard } from "@/components/ui/TiltCard";
 
 const services = [
   {
-    title: "Hair Services",
-    icon: Scissors,
-    description: "Precision cuts and styling tailored to your unique features and lifestyle.",
-    items: ["Haircuts", "Hair Styling", "Blowouts", "Hair Extensions"],
-  },
-  {
-    title: "Hair Color",
+    title: "Hair Coloring",
     icon: Palette,
-    description: "Expert color matching and application for stunning, vibrant results.",
-    items: ["Balayage", "Highlights", "Root Touch-Up", "Full Color"],
+    description: "Explore stunning color transformations and expert applications.",
+    items: ["Full & Partial Color", "Highlights & Foils", "Global Blonde", "Ombre & Balayage", "Fantasy Color"],
   },
   {
-    title: "Treatments",
+    title: "Women's Styling",
+    icon: Scissors,
+    description: "Precision cuts and styling tailored to your unique features.",
+    items: ["Women's Cut & Style", "Shampoo & Blow Dry", "Blow Dry & Curling", "Updos", "Formal Styling"],
+  },
+  {
+    title: "Men's Grooming",
+    icon: Crown,
+    description: "Professional cuts and grooming for the modern man.",
+    items: ["Men's Haircuts", "Styling", "Professional Consultation"],
+  },
+  {
+    title: "Children's Haircuts",
+    icon: Sparkles,
+    description: "Friendly and patient haircuts for your little ones.",
+    items: ["Boy's Haircut", "Girl's Haircut"],
+  },
+  {
+    title: "Hair Treatments",
     icon: Sparkles,
     description: "Revitalizing treatments to restore health and shine to your hair.",
-    items: ["Keratin Treatment", "Deep Conditioning", "Scalp Care"],
+    items: ["Deep Conditioning", "Blonde Conditioning", "Perm Services"],
   },
   {
-    title: "Special Occasion",
-    icon: Crown,
-    description: "Elegant styling for weddings, galas, and your most important events.",
-    items: ["Bridal Hair", "Event Styling", "Photoshoot Styling"],
+    title: "Facial Waxing",
+    icon: Sparkles,
+    description: "Gentle and precise facial waxing services.",
+    items: ["Eyebrow Wax", "Lip Wax", "Chin Wax", "Facial Waxing"],
   },
 ];
 
@@ -60,7 +72,7 @@ export function ServicesSection() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(255,100,100,0.8)]"
+            className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(247,231,206,0.6)]"
           >
             Our Services
           </motion.span>
@@ -89,7 +101,7 @@ export function ServicesSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           {services.map((service, index) => (
             <motion.div
@@ -97,7 +109,7 @@ export function ServicesSection() {
               variants={itemVariants}
               className="h-full"
             >
-              <TiltCard className="h-full group relative flex flex-col p-[2px] rounded-[1.5rem] bg-gradient-to-br from-red-500 via-pink-500 to-orange-500 transition-all duration-300 shadow-[0_0_30px_rgba(255,100,100,0.4)] hover:shadow-[0_0_50px_rgba(255,100,100,0.6)] overflow-hidden">
+              <TiltCard className="h-full group relative flex flex-col p-[2px] rounded-[1.5rem] bg-gradient-to-br from-primary/60 via-secondary/60 to-primary/60 transition-all duration-300 shadow-[0_0_30px_rgba(212,175,55,0.2)] hover:shadow-[0_0_50px_rgba(212,175,55,0.5)] overflow-hidden">
                 <div className="h-full w-full bg-black rounded-[calc(1.5rem-2px)] p-8 flex flex-col relative overflow-hidden">
                   {/* Hover Background Effect */}
                   <div className="absolute inset-0 bg-secondary/10 translate-y-[100%] group-hover:translate-y-0 transition-transform duration-500 ease-in-out" />

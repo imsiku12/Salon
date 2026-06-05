@@ -9,23 +9,23 @@ const testimonials = [
     id: 1,
     name: "Sarah Jenkins",
     role: "Regular Client",
-    content: "Absolutely phenomenal experience! The team at D3 Salon took my vague ideas and completely transformed my hair. The balayage is flawless, and the entire staff made me feel like royalty from the moment I walked in.",
+    content: "Absolutely phenomenal experience! The friendly staff at D3 Salon makes every visit special. Their expert stylists consistently deliver perfect results, and the family atmosphere is so welcoming.",
     rating: 5,
     image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop",
   },
   {
     id: 2,
     name: "Emily Rodriguez",
-    role: "Bridal Client",
-    content: "I booked D3 for my wedding day, and it was the best decision I made. They styled my hair exactly how I pictured it, and it lasted all night long through dancing and humidity. True professionals!",
+    role: "Color Client",
+    content: "The professional coloring services here are unmatched. They transformed my hair exactly how I pictured it, all at an incredibly affordable price. True professionals with excellent customer service!",
     rating: 5,
     image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=200&auto=format&fit=crop",
   },
   {
     id: 3,
     name: "Amanda Chen",
-    role: "Color Correction Client",
-    content: "After a disaster at another salon, D3 saved my hair. Their color specialists are true artists who understand exactly how to correct and treat damaged hair. My hair has never looked or felt healthier.",
+    role: "Family Client",
+    content: "I've been bringing my whole family here for years. The consistent results and warm, family-friendly environment make it the best salon in town. Their affordable pricing is just the cherry on top.",
     rating: 5,
     image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop",
   },
@@ -50,7 +50,7 @@ export function TestimonialsSection() {
 
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(255,100,100,0.8)]">
+          <span className="text-secondary font-medium tracking-widest uppercase mb-4 block drop-shadow-[0_0_15px_rgba(247,231,206,0.6)]">
             Success Stories
           </span>
           <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6 text-foreground">
@@ -95,7 +95,7 @@ export function TestimonialsSection() {
                 >
                   <div className="flex gap-1 mb-8">
                     {[...Array(testimonials[currentIndex].rating)].map((_, i) => (
-                      <Star key={i} className="h-6 w-6 fill-secondary text-secondary" />
+                      <Star key={i} className="h-6 w-6 fill-primary text-primary" />
                     ))}
                   </div>
                   
@@ -126,7 +126,7 @@ export function TestimonialsSection() {
                 key={index}
                 onClick={() => setCurrentIndex(index)}
                 className={`h-2 rounded-full transition-all duration-300 ${
-                  index === currentIndex ? "w-10 bg-secondary" : "w-2 bg-border hover:bg-muted-foreground/40"
+                  index === currentIndex ? "w-10 bg-primary" : "w-2 bg-border hover:bg-muted-foreground/40"
                 }`}
               />
             ))}

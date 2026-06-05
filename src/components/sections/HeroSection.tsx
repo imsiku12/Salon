@@ -26,17 +26,17 @@ export function HeroSection() {
         className="absolute inset-0 z-0 bg-background overflow-hidden"
       >
         <BackgroundGradientAnimation
-          gradientBackgroundStart="rgb(5, 11, 20)"
-          gradientBackgroundEnd="rgb(5, 11, 20)"
-          firstColor="0, 240, 255"
-          secondColor="0, 255, 102"
-          thirdColor="0, 200, 255"
-          fourthColor="0, 255, 150"
-          fifthColor="0, 180, 255"
-          pointerColor="0, 240, 255"
+          gradientBackgroundStart="rgb(10, 10, 10)"
+          gradientBackgroundEnd="rgb(10, 10, 10)"
+          firstColor="212, 175, 55"
+          secondColor="247, 231, 206"
+          thirdColor="255, 255, 255"
+          fourthColor="218, 165, 32"
+          fifthColor="250, 240, 230"
+          pointerColor="212, 175, 55"
           size="50%"
           blendingValue="screen"
-          className="absolute inset-0 z-0"
+          className="absolute inset-0 z-0 opacity-80"
         />
         
         {/* Faint Classic Background Image */}
@@ -62,8 +62,8 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <span className="text-secondary font-medium tracking-widest uppercase mb-4 block">
-            Welcome to Premium
+          <span className="text-primary font-medium tracking-widest uppercase mb-4 block">
+            Premium Family Hair Salon
           </span>
         </motion.div>
 
@@ -71,9 +71,9 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-white max-w-4xl mb-6 leading-tight"
+          className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-white max-w-4xl mb-6 leading-tight drop-shadow-[0_0_15px_rgba(212,175,55,0.4)]"
         >
-          D3 Salon — Where Beauty Meets Confidence
+          Transform Your Look With Expert Hair Care
         </motion.h1>
 
         <motion.p
@@ -82,7 +82,7 @@ export function HeroSection() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="text-lg md:text-xl text-white/90 max-w-2xl mb-10"
         >
-          Premium hair styling, color, treatments, and beauty services crafted to elevate your look.
+          Professional cuts, color, styling, and beauty services for women, men, and children.
         </motion.p>
 
         <motion.div
@@ -92,14 +92,14 @@ export function HeroSection() {
           className="flex flex-col sm:flex-row gap-4"
         >
           <MagneticEffect>
-            <Button size="lg" className="rounded-full font-button bg-secondary text-secondary-foreground hover:bg-secondary/90 text-lg px-8 py-6 h-auto transition-all duration-300 hover:shadow-[0_0_40px_rgba(255,100,100,0.6)]">
+            <Button size="lg" className="rounded-full font-button bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8 py-6 h-auto transition-all duration-300 hover:shadow-[0_0_40px_rgba(212,175,55,0.6)]">
               <Calendar className="mr-2 h-5 w-5" />
               Book Appointment
             </Button>
           </MagneticEffect>
           <a href="tel:+14699807770">
             <MagneticEffect>
-              <Button size="lg" variant="outline" className="rounded-full font-button bg-white/10 text-white border-white hover:bg-white hover:text-black text-lg px-8 py-6 h-auto w-full sm:w-auto transition-all duration-300 hover:shadow-[0_0_40px_rgba(255,100,100,0.6)]">
+              <Button size="lg" variant="outline" className="rounded-full font-button bg-white/10 text-white border-white hover:bg-white hover:text-black text-lg px-8 py-6 h-auto w-full sm:w-auto transition-all duration-300 hover:shadow-[0_0_40px_rgba(247,231,206,0.6)]">
                 <Phone className="mr-2 h-5 w-5" />
                 Call Now
               </Button>
